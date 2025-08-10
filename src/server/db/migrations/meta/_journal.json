@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1727031491494,
+      "tag": "0000_mean_arachne",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1727040987635,
+      "tag": "0001_wooden_talon",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1727305844754,
+      "tag": "0002_tense_toad",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1749507229254,
+      "tag": "0003_magenta_jane_foster",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1749859586674,
+      "tag": "0004_add_temperature_humidity_to_maintenance_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1752536377342,
+      "tag": "0005_pale_pet_avengers",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1754862029996,
+      "tag": "0006_glorious_hiroim",
+      "breakpoints": true
+    }
+  ]
+}
